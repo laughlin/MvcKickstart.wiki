@@ -14,7 +14,7 @@ public class TestTable {
 
 ### How do I change a sql data type?
 
-> SQL types are defined in [DbExtensions.cs](https://github.com/jgeurts/MvcKickstart/blob/0dab713d68b4733bf22cd37598cfbb376faa2ba3/MvcKickstart/Infrastructure/Data/DbExtensions.cs#L446-L458). Look near the bottom for the TypeToSqlType field.
+> SQL types are defined in [DbExtensions.cs](https://github.com/laughlin/MvcKickstart/blob/0dab713d68b4733bf22cd37598cfbb376faa2ba3/MvcKickstart/Infrastructure/Data/DbExtensions.cs#L446-L458). Look near the bottom for the TypeToSqlType field.
 
 ### How do I specify a primary key?
 ```csharp
